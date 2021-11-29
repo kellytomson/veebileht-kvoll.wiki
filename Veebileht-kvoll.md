@@ -1,5 +1,3 @@
-#  Veebileht-Kvoll
-
 ## Eesmärk
 
 Veebilehe eesmärk on tutvustada kukkurlooma kvolli (ing. k. quoll). Ilmselgelt pole suurem osa populatsioonist sellest loomast kunagi kuulnud, see on väga nukker ja seda tuleks parandada. 
